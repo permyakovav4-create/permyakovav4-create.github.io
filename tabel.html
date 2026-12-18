@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Табель учёта рабочего времени — скачать программу для формирования табеля</title>
+<meta name="description" content="Программа для табеля учёта рабочего времени: автоматически формирует табель по сотрудникам и подразделениям, считает часы и выгружает в Excel. Скачать бесплатно демо-версию 30 дней.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Табель учёта рабочего времени — программа для формирования табеля, скачать">
+<meta property="og:description" content="Автоматическое формирование табеля учёта рабочего времени, учёт часов, экспорт в Excel. Бесплатная демо-версия 30 дней без активации.">
+<meta property="og:locale" content="ru_RU">
+<meta name="theme-color" content="#0f2a43">
+<link rel="stylesheet" href="assets/css/style.css">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+   ym(115195810, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+</script>
+<script type="text/javascript">
+   document.addEventListener('click', function (e) {
+     var link = e.target.closest && e.target.closest('a[href$=".exe"]');
+     if (link) { ym(115195810, 'reachGoal', 'download'); }
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115195810" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner container">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="3"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="7" x2="8" y2="8"/><line x1="12" y1="7" x2="12" y2="8"/><line x1="16" y1="7" x2="16" y2="8"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">График работ</span>
+        <span class="brand-tag">и учёта рабочего времени</span>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="svodny-urv.html">Сводный УРВ</a>
+      <a href="tabel.html">Табель</a>
+      <a href="download.html">Демо-версия</a>
+    </nav>
+    <div class="header-cta">
+      <a href="download.html" class="btn btn-primary">Скачать демо</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="hero-bg" src="assets/img/hero-office.jpg" alt="Сотрудник в офисе за компьютером формирует табель учёта рабочего времени">
+  <div class="hero-overlay"></div>
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Табель учёта рабочего времени</div>
+      <h1>Табель учёта рабочего времени <span class="accent">автоматически</span> — из готового графика</h1>
+      <p class="lead">Программа сама формирует табель по сотрудникам и подразделениям, считает часы 8 и 11, выходные и пересменки и выгружает готовый табель в Excel — без ручного заполнения.</p>
+      <div class="hero-actions">
+        <a href="download.html" class="btn btn-primary btn-lg">Скачать демо-версию</a>
+        <a href="#features" class="btn btn-ghost btn-lg">Что умеет программа</a>
+      </div>
+      <div class="hero-note">
+        <span>✓ 30 дней бесплатно</span>
+        <span>✓ Без активации</span>
+        <span>✓ Экспорт в Excel</span>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="schedule-card">
+        <div class="sc-top">
+          <div><div class="sc-title">Табель на месяц</div><div class="sc-sub">Учёт часов</div></div>
+          <div class="sc-status">● Готов</div>
+        </div>
+        <div class="sc-rows">
+          <div class="sc-row">
+            <div class="sc-name">Иванов И.И.</div>
+            <div class="sc-days"><span class="sc-cell w">8</span><span class="sc-cell w">8</span><span class="sc-cell h">В</span><span class="sc-cell w">11</span><span class="sc-cell w">11</span><span class="sc-cell h">В</span><span class="sc-cell o">0</span></div>
+          </div>
+          <div class="sc-row">
+            <div class="sc-name">Петров П.П.</div>
+            <div class="sc-days"><span class="sc-cell h">В</span><span class="sc-cell w">11</span><span class="sc-cell w">11</span><span class="sc-cell h">В</span><span class="sc-cell w">8</span><span class="sc-cell w">8</span><span class="sc-cell o">0</span></div>
+          </div>
+          <div class="sc-row">
+            <div class="sc-name">Сидоров С.С.</div>
+            <div class="sc-days"><span class="sc-cell w">11</span><span class="sc-cell h">В</span><span class="sc-cell v">8</span><span class="sc-cell w">8</span><span class="sc-cell h">В</span><span class="sc-cell w">11</span><span class="sc-cell o">0</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head">
+      <h2>Что умеет программа по табелю</h2>
+      <p>Табель формируется из данных графика — часы, выходные и пересменки считаются по единым правилам.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="feature-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg></div>
+        <h3>Учёт часов</h3>
+        <p>Смены 8 и 11 часов, выходные «В» и нулевые дни считаются автоматически для каждого сотрудника.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="3"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="7" x2="8" y2="8"/><line x1="12" y1="7" x2="12" y2="8"/></svg></div>
+        <h3>По подразделениям</h3>
+        <p>Табель строится по станциям, складам, цехам и офисам — единый учёт по всей организации.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12"/><path d="m7 8 5 5 5-5"/><path d="M5 21h14"/></svg></div>
+        <h3>Экспорт в Excel</h3>
+        <p>Готовый табель сохраняется в .xlsx и печатается на А4 — сразу для сдачи в офис.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section demo-band" id="demo">
+  <div class="container demo-grid">
+    <div>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.3rem);margin:0 0 24px;letter-spacing:-.4px;">Скачать программу для табеля учёта рабочего времени бесплатно</h2>
+      <ul class="demo-list">
+        <li><span class="check">✓</span>Табель формируется из данных графика автоматически, без ручного ввода.</li>
+        <li><span class="check">✓</span>Учёт часов, выходных и пересменок по единым правилам.</li>
+        <li><span class="check">✓</span>Экспорт готового табеля в Excel и печать на А4.</li>
+        <li><span class="check">✓</span>Демо-версия 30 дней, без активации, работает локально без интернета.</li>
+      </ul>
+    </div>
+    <div class="demo-right">
+      <h3>Демо-версия</h3>
+      <div class="big">30 дней</div>
+      <div class="sub">бесплатно · без активации · экспорт в Excel</div>
+      <a href="https://github.com/permyakovav4-create/permyakovav4-create.github.io/releases/download/demo-1.0/GrafikRabot_Demo.exe" class="btn btn-primary btn-xl" download>Скачать бесплатно</a>
+      <div class="sub" style="margin-top:14px;text-align:center;">Полная версия — по запросу у автора</div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="footer-brand">График работ и учёта рабочего времени</div>
+      <div style="margin-top:6px;font-size:.9rem;">Автоматическое построение графиков смен, Сводный УРВ и табель учёта рабочего времени.</div>
+    </div>
+    <div class="footer-contact">
+      Автор: Андрей Валерьевич ·<br>
+      Телефон / WhatsApp / Telegram: <a href="tel:+79221033337">8 922 103-33-37</a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-meta">
+      <span>© <span id="year">2026</span>. Демо-версия распространяется бесплатно.</span>
+      <span><a href="index.html" style="color:#57e29b;">Главная</a> · <a href="svodny-urv.html" style="color:#57e29b;">Сводный УРВ</a> · <a href="download.html" style="color:#57e29b;">Скачать</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
